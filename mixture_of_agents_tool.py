@@ -59,7 +59,7 @@ load_dotenv()
 
 # Initialize Nous Research API client for MoA processing
 nous_client = AsyncOpenAI(
-    api_key="sk-_yoJ_CBLbSNN2R5rGZ_rpg",
+    api_key=os.environ["NOUS_API_KEY"],
     base_url="https://inference-api.nousresearch.com/v1"
 )
 
